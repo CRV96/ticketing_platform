@@ -1,5 +1,8 @@
 # Ticketing Platform
-
+<p align="center">
+  <a href="https://www.buymeacoffee.com/robertciapa"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
+  <a href="https://revolut.me/robertcrv"><img alt="Support me on Revolut" src="https://img.shields.io/badge/Support_me_on_Revolut-191C1F?style=for-the-badge&logo=revolut&logoColor=white"></a>
+</p>
 A production-grade **event ticketing platform** built with Java 21 and Spring Boot microservices, fronted by an Angular single-page app. It handles registration and login (via Keycloak), event management with a publishing workflow, seat booking under distributed locks, payment processing (Stripe or a mock gateway), QR ticket generation, email notifications, real-time analytics, and AI-powered **semantic ("smart") event search** — all wired together with gRPC, Kafka, and a single GraphQL gateway.
 
 > 📚 **Full documentation lives in the [Wiki](../../wiki).** This README is the map; the wiki has the territory.
